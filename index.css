@@ -1,4 +1,18 @@
 body {
+    display: flex;
+    text-align: center;
+    align-items: center;
     margin: 0;
     background:#1F2937;
+    justify-content: center;
+}
+#userentry{
+    width: 550px;
+height: 285px;
+opacity: 1px;
+background: #6943FF;
+align-items: center;
+text-align: center;
+
+
 }
