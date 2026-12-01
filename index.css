@@ -1,5 +1,4 @@
 body {
-    display: flex;
     text-align: center;
     align-items: center;
     margin: 0;
@@ -7,31 +6,44 @@ body {
     justify-content: center;
 }
 #userentry{
-    width: 550px;
+width: 550px;
 height: 285px;
 opacity: 1px;
 background: #6943FF;
-align-items: center;
-text-align: center;
 
+ display: flex;
+    flex-direction: column;
 
 }
 #ustry{
-    width: 117px;
+width: 117px;
 height: 83px;
-top: 101px;
-left: 217px;
+margin-top: 101px;
+margin-left: 217px;
 opacity: 1px;
 border-radius: 5px;
+border: 2px solid #B295FF;
 border-width: 2px;
-background: #6943FF;;
+background: #6943FF;
+
+
+font-family: Inter;
+font-weight: 800;
+font-style: Extra Bold;
+font-size: 58px;
+line-height: 24.39px;
+letter-spacing: 0%;
+text-align: center;
+
+
+
 
 }
-#convert{
+#cnvrt-btn{
     width: 117px;
 height: 42px;
-top: 209px;
-left: 217px;
+margin-top: 209px;
+margin-left: 217px;
 opacity: 1px;
 border-radius: 5px;
 background:grey;
