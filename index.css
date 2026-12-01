@@ -16,6 +16,17 @@ text-align: center;
 
 
 }
+#ustry{
+    width: 117px;
+height: 83px;
+top: 101px;
+left: 217px;
+opacity: 1px;
+border-radius: 5px;
+border-width: 2px;
+background: #6943FF;;
+
+}
 #convert{
     width: 117px;
 height: 42px;
