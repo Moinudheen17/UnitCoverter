@@ -1,4 +1,6 @@
 body {
+     display: flex;
+    flex-direction: column;
     text-align: center;
     align-items: center;
     margin: 0;
@@ -10,7 +12,7 @@ width: 550px;
 height: 285px;
 opacity: 1px;
 background: #6943FF;
-
+align-items: center;
  display: flex;
     flex-direction: column;
 
@@ -18,8 +20,6 @@ background: #6943FF;
 #ustry{
 width: 117px;
 height: 83px;
-margin-top: 101px;
-margin-left: 217px;
 opacity: 1px;
 border-radius: 5px;
 border: 2px solid #B295FF;
@@ -40,13 +40,14 @@ text-align: center;
 
 }
 #cnvrt-btn{
-    width: 117px;
-height: 42px;
-margin-top: 209px;
-margin-left: 217px;
-opacity: 1px;
-border-radius: 5px;
-background:grey;
-color: #FFFFFF;
+  width: 117px;
+    height: 42px;
+    border-radius: 5px;
+    border: none;
+    background: #FFFFFF;
+    color: #3D3D3D;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 16px;
 
 }
