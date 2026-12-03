@@ -23,18 +23,18 @@ converter.addEventListener("click", function (){
     //length
     const feet = (meterToFeet *baseValue ).toFixed(3)
     const meter = (meterToFeet/baseValue).toFixed(3)
-    lengthEl.textContent=`${baseValue} meters = ${feet} feet | ${baseValue} feet = ${meter} meters `
+    lengthEl.textContent=`${baseValue} meters = ${feet} feet |  ${baseValue} feet = ${meter} meters `
 
 
     //liter
 
     const gallons = (baseValue * literToGallon).toFixed(3)
     const liters = (baseValue / literToGallon).toFixed(3)
-    volumeEl.textContent = `${baseValue} liters = ${gallons} gallons | ${baseValue} gallons = ${liters} liters`
+    volumeEl.textContent = `${baseValue} liters = ${gallons} gallons |  ${baseValue} gallons = ${liters} liters`
 
     //kg
     const kilos = (baseValue * kiloToPound).toFixed(3)
     const pound = (baseValue/kiloToPound).toFixed(3)
-    massEl.textContent = `${baseValue} kilograms = ${kilos}|${feet} `
+    massEl.textContent = `${baseValue} kilograms = ${kilos} pounds |  ${baseValue} pounds = ${pound} kilograms`
 
 })

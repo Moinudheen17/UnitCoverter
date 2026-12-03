@@ -9,10 +9,11 @@ body {
     color: #FFFFFF;
 }
 #userentry{
-width: 550px;
-height: 285px;
+width: 1250px;
+height: 385px;
 opacity: 1px;
 background: #6943FF;
+background-size: cover;
 align-items: center;
  display: flex;
     flex-direction: column;
